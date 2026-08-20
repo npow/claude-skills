@@ -23,6 +23,7 @@
         "./build-python-library",
         "./canon-design-review",
         "./canon-pr-review",
+        "./canon-review",
         "./ccr-models",
         "./ccr-run",
         "./chart",
