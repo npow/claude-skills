@@ -134,6 +134,7 @@ All render live in the browser — never static images.
 
 | Skill | What it does |
 |---|---|
+| `/academic-paper-writing` | Draft or revise research papers and submissions using evidence, venue rules, and exemplar papers. |
 | `/docx` | Create, read, edit Word documents — TOCs, tracked changes, templates. |
 | `/pptx` | Create, read, edit PowerPoint presentations. |
 | `/xlsx` | Create, read, edit spreadsheets — formulas, charts, data cleaning. |

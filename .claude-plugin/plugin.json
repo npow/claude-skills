@@ -16,6 +16,7 @@
     "autopilot"
   ],
   "skills": [
+    "./academic-paper-writing",
     "./autopilot",
     "./build",
     "./build-python-library",
